@@ -1,0 +1,13 @@
+﻿Live Split Pin 4.2  ·  PinSplit for Windows
+
+1. Extract the ZIP and run PinSplit.exe. If upgrading, exit the previous helper in the system tray. Leave LiveSplit running.
+2. Click English in the title bar or press F2. Click 中文 to switch back. You can also use the tray menu. PinSplit remembers the language automatically.
+3. Already running LiveSplit? Select that version and click Pin timer. Your current run stays open. Otherwise browse for your .lss splits file, choose your LiveSplit version, and check Launch timer if needed. Add LiveSplit.exe in the version menu if it is missing.
+4. Switch to Hollow Knight. PinSplit restores the timer above the game when the game is in the foreground. In Launch options, you can override the .lsl layout or skip the picker next time. Hold Shift at startup to show the picker again.
+
+Left-click the tray icon to reopen the picker. Right-click to pause pinning, switch languages or exit. Closing the timer exits PinSplit. Exiting PinSplit leaves the timer open.
+
+If the timer disappears, restore it, check that pinning is on and run both apps with normal permissions. Try windowed or borderless mode if exclusive fullscreen prevents desktop overlays.
+
+Requires Windows, .NET Framework 4.8 and a separate LiveSplit installation. Settings live under %LOCALAPPDATA%\PinSplit. This is an independent, unofficial utility. The executable is not signed with Windows Authenticode. Download it from Releases and check SHA256SUMS.txt.
+https://github.com/Michae1o/Live-Split-Pin/releases

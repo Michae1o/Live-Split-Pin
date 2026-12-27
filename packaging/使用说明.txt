@@ -1,0 +1,11 @@
+﻿Live Split Pin 4.2  ·  PinSplit for Windows
+
+1. 先解压，再运行 PinSplit.exe。升级前请在托盘退出旧版助手，无需关闭 LiveSplit。
+2. 如需切换语言，点击窗口右上角的 English 或中文，或按 F2。也可在系统托盘中右键切换。语言会保留到下一次启动。
+3. 已打开计时器时，选择正在运行的版本，直接点「置顶当前窗口」。当前表和进度不变。没有打开时，点击「浏览」选择 .lss 文件，确认 LiveSplit 版本，并勾选「同时打开计时器」。若没有找到程序，请从版本菜单添加 LiveSplit.exe。
+4. 进入《空洞骑士》。助手仅在游戏位于前台时恢复计时器层级。启动选项中可以更改 .lsl 布局，或跳过下次选择。按住 Shift 打开可以重新选择。
+
+左键点击托盘图钉重新选择。右键可暂停、切换语言或退出助手。退出助手保留计时器，关闭所选计时器则结束助手。看不到计时器时，确认没有最小化或暂停，游戏和计时器均使用普通权限，必要时改用窗口或无边框模式。
+
+需要 Windows、.NET Framework 4.8 和单独安装的 LiveSplit。设置保存在 %LOCALAPPDATA%\PinSplit。PinSplit 是独立的非官方工具。程序未做 Windows Authenticode 签名。建议从官方项目仓库的 Releases 下载并核对 SHA256SUMS.txt。
+https://github.com/Michae1o/Live-Split-Pin/releases

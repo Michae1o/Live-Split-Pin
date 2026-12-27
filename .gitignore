@@ -1,0 +1,15 @@
+/build/
+/dist/
+*.exe
+*.pdb
+*.zip
+*.lss
+*.lsl
+*.pfx
+*.p12
+*.key
+settings.xml
+language.txt
+.vs/
+Thumbs.db
+desktop.ini

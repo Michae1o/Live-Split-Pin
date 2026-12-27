@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings>
+  <s id="AppTitle" zh="PinSplit · 空洞骑士计时器置顶" en="PinSplit · Hollow Knight Timer"/>
+  <s id="Tagline" zh="空洞骑士计时器置顶助手" en="Hollow Knight timer"/>
+  <s id="SwitchName" zh="English" en="中文"/>
+  <s id="SwitchHelp" zh="Switch to English   F2" en="切换为简体中文   F2"/>
+  <s id="SwitchTray" zh="Switch to English" en="切换到中文"/>
+  <s id="SwitchFailed" zh="本次已切换语言，但无法保存。请检查本机设置目录的写入权限。" en="The language changed for this session. PinSplit couldn't save your preference."/>
+  <s id="HelpTip" zh="使用帮助   F1" en="Help   F1"/>
+  <s id="Help" zh="帮助" en="Help"/>
+  <s id="Minimize" zh="最小化" en="Minimize"/>
+  <s id="Maximize" zh="最大化" en="Maximize"/>
+  <s id="Restore" zh="还原" en="Restore"/>
+  <s id="CloseTip" zh="关闭   Alt + F4" en="Close   Alt + F4"/>
+  <s id="Close" zh="关闭" en="Close"/>
+  <s id="RecentHint" zh="最近使用的计时表" en="Recent splits files"/>
+  <s id="Recents" zh="最近使用" en="Recent"/>
+  <s id="PickTimer" zh="选择计时器" en="Select splits"/>
+  <s id="Personal" zh="个人计时表" en="Splits file"/>
+  <s id="PickHint" zh="浏览个人计时表 .lss" en="Browse for a splits file (.lss)"/>
+  <s id="Browse" zh="浏览…" en="Browse…"/>
+  <s id="ChooseFile" zh="选择你的计时表" en="Choose a splits file"/>
+  <s id="DropSheet" zh="选择或拖入 LiveSplit 的 .lss 文件" en="Browse or drop a LiveSplit .lss file here"/>
+  <s id="SegmentName" zh="查看分段名称" en="View segment names"/>
+  <s id="SegmentTip" zh="查看这张表的分段" en="Show segments in this file"/>
+  <s id="ChooseVersion" zh="切换 LiveSplit 版本，或添加其他程序" en="Switch LiveSplit versions or add a timer"/>
+  <s id="VersionMenu" zh="LiveSplit 版本下拉菜单" en="Select a LiveSplit version"/>
+  <s id="Version" zh="LiveSplit 版本" en="LiveSplit version"/>
+  <s id="Running" zh="运行中" en="Running"/>
+  <s id="Idle" zh="未启动" en="Not running"/>
+  <s id="AppPlaceholder" zh="选择程序" en="Select an app"/>
+  <s id="ExpandToggle" zh="展开或收起启动选项" en="Toggle launch options"/>
+  <s id="Options" zh="启动选项" en="Launch options"/>
+  <s id="Linked" zh="布局跟随计时表" en="Linked layout"/>
+  <s id="Layout" zh="布局" en="Layout"/>
+  <s id="LayoutBrowse" zh="选择布局…" en="Browse…"/>
+  <s id="LayoutTip" zh="选择 .lsl 布局文件   Ctrl + L" en="Choose a layout (.lsl)   Ctrl + L"/>
+  <s id="Default" zh="恢复默认" en="Reset"/>
+  <s id="LayoutResetTip" zh="跟随计时表内置的布局" en="Use the layout linked to the splits file"/>
+  <s id="RecentLayouts" zh="最近使用的布局" en="Recent layouts"/>
+  <s id="QuickNext" zh="下次直接启动" en="Skip this window next time"/>
+  <s id="QuickNextHint" zh="按住 Shift 打开 PinSplit，可重新选择计时表和版本。" en="Hold Shift when opening PinSplit to change your splits or timer."/>
+  <s id="Pin" zh="置顶当前窗口" en="Pin timer"/>
+  <s id="LaunchToo" zh="同时打开计时器" en="Launch timer if needed"/>
+  <s id="Versions" zh="计时器程序版本" en="Timer versions"/>
+  <s id="NoTimers" zh="未找到程序。请添加 LiveSplit.exe，或拖入它所在的文件夹。" en="Add LiveSplit.exe or drop its folder here."/>
+  <s id="Rescan" zh="重新查找" en="Refresh"/>
+  <s id="RescanHint" zh="刷新程序列表   F5" en="Refresh timers   F5"/>
+  <s id="AddVersion" zh="＋  添加其他版本…" en="＋  Add another version…"/>
+  <s id="AddExeHint" zh="选择 .exe 程序   Ctrl + P" en="Choose a timer (.exe)   Ctrl + P"/>
+  <s id="SegmentList" zh="计时表分段" en="Segments"/>
+  <s id="EmptyRecent" zh="还没有最近使用的文件。" en="No recent files yet."/>
+  <s id="BrowseFile" zh="浏览文件…" en="Browse files…"/>
+  <s id="UseCurrent" zh="沿用当前计时表" en="Use current splits"/>
+  <s id="DragTitle" zh="松开以载入计时表" en="Drop to load splits"/>
+  <s id="DragHint" zh="也可拖入 .lsl 布局、LiveSplit.exe 或它所在的文件夹" en="You can also drop a .lsl file, LiveSplit.exe or its folder."/>
+  <s id="Done" zh="完成" en="Done"/>
+  <s id="HelpPick" zh="选择计时器" en="Choose splits"/>
+  <s id="HelpPickBody" zh="浏览或拖入 .lss 计时表。点击分段数查看每一段的名称。切换 LiveSplit 版本会保留选中的表。" en="Browse for a .lss file or drop one here. Click the segment count to see names. Switching versions keeps your selected file."/>
+  <s id="HelpPin" zh="打开与置顶" en="Pin a timer"/>
+  <s id="HelpPinBody" zh="已有窗口时直接置顶，保留当前计时表。勾选“同时打开计时器”后，所选版本未运行时才会打开上方的表。" en="An open timer keeps its current run. Select “Launch timer if needed” to open your splits when that version is not already running."/>
+  <s id="HelpTray" zh="快捷使用" en="Quick access"/>
+  <s id="HelpTrayBody" zh="按住 Shift 打开可重新选择。按 F2 切换语言。右键点托盘图标可以切换语言、暂停或退出。" en="Hold Shift on startup to show the picker. Press F2 to change languages. Right-click the tray icon to switch languages, pause or quit."/>
+  <s id="HelpHidden" zh="看不到计时器" en="Timer hidden?"/>
+  <s id="HelpHiddenBody" zh="检查是否最小化或暂停。游戏使用独占全屏时可尝试窗口或无边框模式。" en="Restore the timer and check that pinning is on. For exclusive fullscreen, try windowed or borderless mode."/>
+  <s id="Keys" zh="Ctrl + O  选表　 Ctrl + P  程序　 Ctrl + L  布局　 F2  语言　 F5  刷新" en="Ctrl + O  Splits     Ctrl + P  Timer     Ctrl + L  Layout     F2  Language     F5  Refresh"/>
+  <s id="Expand" zh="展开启动选项" en="Expand launch options"/>
+  <s id="Collapse" zh="收起启动选项" en="Collapse launch options"/>
+  <s id="UseLast" zh="沿用 LiveSplit 当前的表" en="Use LiveSplit’s current splits"/>
+  <s id="UseLinked" zh="恢复跟随计时表" en="Use linked layout"/>
+  <s id="Unnamed" zh="未命名分段" en="Unnamed segment"/>
+  <s id="AllSegments" zh="全部分段  ·  {0}" en="All segments  ·  {0}"/>
+  <s id="FirstSegments" zh="前 {0} 个分段" en="First {0} segments"/>
+  <s id="OneSegment" zh="1 个分段" en="1 segment"/>
+  <s id="Nsegments" zh="{0} 个分段" en="{0} segments"/>
+  <s id="ShowCount" zh="查看{0}" en="Show {0}"/>
+  <s id="AppLabel" zh="计时程序" en="Timer app"/>
+  <s id="AddExe" zh="添加 LiveSplit.exe" en="Add LiveSplit.exe"/>
+  <s id="AddTip" zh="添加版本   Ctrl + P" en="Add timer   Ctrl + P"/>
+  <s id="SheetBrowseTip" zh="点此浏览，或拖入一个 .lss 文件" en="Click to browse or drop a .lss file here"/>
+  <s id="SheetDefault" zh="LiveSplit 计时表" en="LiveSplit splits"/>
+  <s id="ChooseSplitsTip" zh="选择 .lss 计时表   Ctrl + O" en="Choose splits (.lss)   Ctrl + O"/>
+  <s id="LinkedFile" zh="跟随计时表 · " en="Linked · "/>
+  <s id="UseDefault" zh="使用 LiveSplit 的布局" en="LiveSplit default"/>
+  <s id="AutoLayout" zh="由 LiveSplit 自动选择" en="Let LiveSplit choose the layout"/>
+  <s id="Custom" zh="自定义布局" en="Custom layout"/>
+  <s id="DefaultLayout" zh="默认布局" en="Default layout"/>
+  <s id="QuickSuffix" zh="  ·  直接启动" en="  ·  Quick start"/>
+  <s id="Quick" zh="直接启动" en="Quick start"/>
+  <s id="Manual" zh="手动启动" en="Manual start"/>
+  <s id="LaunchTip" zh="需要时启动所选计时器。已运行时只复用现有窗口，不会重复打开。" en="Start the selected timer if needed. Reuse it if it’s already open."/>
+  <s id="PinExistingTip" zh="使用现有窗口，保留当前计时表。" en="Pin the open window without changing its splits."/>
+  <s id="PinNewTip" zh="打开计时器后保持窗口可见。" en="Keep the timer visible over Hollow Knight."/>
+  <s id="AddLS" zh="添加 LiveSplit" en="Add LiveSplit"/>
+  <s id="HintNoApp" zh="请先添加 LiveSplit.exe。" en="Add LiveSplit.exe first."/>
+  <s id="HintActive" zh="已在运行，保留当前计时表。" en="Using the open timer."/>
+  <s id="HintOther" zh="其他版本正在运行。" en="Another version is running."/>
+  <s id="HintManual" zh="请先手动打开所选计时器。" en="Open the selected timer first."/>
+  <s id="HintOtherApp" zh="启动所选程序并保持置顶。" en="Open and pin this timer."/>
+  <s id="HintQuick" zh="按住 Shift 打开可更改选择。" en="Hold Shift at startup to change this."/>
+  <s id="HintCount" zh="点击分段数查看段名。" en="Click the count to see splits."/>
+  <s id="HintDrop" zh="可拖入 .lss 计时表。" en="Drop a .lss file here."/>
+  <s id="KeepRunning" zh="将沿用现有窗口的表。上方选表仅在启动新计时器时生效。" en="An open timer keeps its current splits. Your selection applies the next time PinSplit launches the timer."/>
+  <s id="LayoutMoved" zh="自定义布局已移动，请在启动选项中恢复默认。" en="Custom layout missing. Reset the layout in Launch options."/>
+  <s id="LinkMissing" zh="表中关联的布局已找不到，将沿用 LiveSplit 的布局。也可以在启动选项里更换。" en="Linked layout missing. LiveSplit will use its default unless you select one in Launch options."/>
+  <s id="SelectSplits" zh="选择个人计时表" en="Open splits"/>
+  <s id="SelectTimer" zh="添加 LiveSplit 或其他计时程序" en="Add LiveSplit or another timer"/>
+  <s id="SelectLayout" zh="选择自定义布局" en="Choose a custom layout"/>
+  <s id="FilterLss" zh="LiveSplit 计时表 (*.lss)|*.lss" en="LiveSplit splits (*.lss)|*.lss"/>
+  <s id="FilterExe" zh="计时程序 (*.exe)|*.exe" en="Timer applications (*.exe)|*.exe"/>
+  <s id="FilterLsl" zh="LiveSplit 布局 (*.lsl)|*.lsl" en="LiveSplit layouts (*.lsl)|*.lsl"/>
+  <s id="BadLocalPath" zh="请把文件复制到本机后再选择。" en="Copy the file to this PC before selecting it."/>
+  <s id="BadFolder" zh="文件夹里没有 LiveSplit.exe。请选择 .lss 文件，或添加程序所在的文件夹。" en="LiveSplit.exe was not found. Choose a .lss file or the folder containing LiveSplit.exe."/>
+  <s id="FileMoved" zh="文件已移动，请重新选择。" en="File not found. Please choose it again."/>
+  <s id="BadSelection" zh="可以同时选择一张 .lss 计时表、一个 .lsl 布局和一个 LiveSplit.exe。" en="Select up to one .lss file, one .lsl file and one LiveSplit.exe at a time."/>
+  <s id="SplitsNeedLiveSplit" zh="请选择 LiveSplit.exe 来打开计时表。" en="Select LiveSplit.exe to open splits."/>
+  <s id="InvalidProgram" zh="请添加有效的本地程序。" en="Select a valid local application."/>
+  <s id="Changed" zh="窗口状态已变化，请确认当前选择。" en="The timer window changed. Check your selection."/>
+  <s id="FoundRunning" zh="已发现正在运行的窗口，请确认所选版本。" en="A timer is now running. Check the selected version."/>
+  <s id="SaveFailed" zh="已连接计时器，但未能保存选择。请检查本机用户配置目录的写入权限。" en="Timer connected. PinSplit could not save your selection. Check write access to your local settings folder."/>
+  <s id="AddProgram" zh="请先从版本菜单添加 LiveSplit.exe。" en="Add LiveSplit.exe from the version menu first."/>
+  <s id="FileMissing" zh="找不到这张表，请重新浏览选择" en="Splits file not found. Choose another file."/>
+  <s id="AccessDenied" zh="无法读取这张表，请检查文件权限" en="Cannot read the splits file. Check its permissions."/>
+  <s id="ReadError" zh="无法读取这张表，请检查文件是否可用" en="Cannot read the splits file. Check that it’s available."/>
+  <s id="InvalidSplits" zh="无法识别这张表，请选择有效的 LiveSplit .lss 文件" en="Choose a valid LiveSplit .lss file."/>
+  <s id="Localized" zh="LiveSplit 汉化版" en="LiveSplit (Chinese)"/>
+  <s id="Pid" zh="进程号  " en="PID  "/>
+  <s id="AppMissing" zh="找不到程序，请从版本菜单添加 LiveSplit.exe。" en="Timer not found. Add LiveSplit.exe from the version menu."/>
+  <s id="InvalidTimer" zh="请添加 LiveSplit.exe，不能选择助手或游戏。" en="Choose LiveSplit.exe instead of the game or PinSplit."/>
+  <s id="LocalProgram" zh="请把程序放在本机后再选择。" en="Select an application on this PC."/>
+  <s id="NotSelf" zh="请选择计时器，不能选择 PinSplit 本身。" en="Select your timer instead of PinSplit."/>
+  <s id="LssMissing" zh="找不到计时表，请点“浏览”重新选择 .lss 文件。" en="Splits file missing. Click Browse to select a .lss file."/>
+  <s id="LslMissing" zh="自定义布局已移动，请在启动选项中改回跟随计时表。" en="Custom layout missing. Reset to the linked layout in Launch options."/>
+  <s id="TimerMoved" zh="上次使用的程序已移动，请在版本菜单中重新选择。" en="The previous timer has moved. Choose one in the version menu."/>
+  <s id="BadSettings" zh="无法读取上次的设置，请重新选择。" en="Could not read saved settings. Please select your timer again."/>
+  <s id="Closed" zh="刚才的窗口已关闭，请重新选择。" en="The timer window closed. Select a window again."/>
+  <s id="OpenFirst" zh="请手动打开计时器，或勾选“同时打开计时器”。" en="Open the timer or select “Launch timer if needed”."/>
+  <s id="JustStarted" zh="LiveSplit 刚刚启动。请确认正在运行的版本，再置顶。" en="LiveSplit just started. Check the running version before pinning."/>
+  <s id="OpenFailed" zh="无法打开所选计时器。" en="Could not start the selected timer."/>
+  <s id="TrayOpen" zh="打开 PinSplit" en="Open PinSplit"/>
+  <s id="TrayPause" zh="暂停自动置顶" en="Pause pinning"/>
+  <s id="TrayResume" zh="恢复自动置顶" en="Resume pinning"/>
+  <s id="TrayExit" zh="退出助手" en="Exit PinSplit"/>
+  <s id="TrayExitDetail" zh="保留计时器" en="Keep timer open"/>
+  <s id="TrayExitAccessible" zh="退出助手，保留计时器" en="Exit PinSplit and leave the timer open"/>
+  <s id="TrayPaused" zh="自动置顶已暂停" en="Pinning paused"/>
+  <s id="TrayReadError" zh="无法读取计时器窗口" en="Cannot read timer window"/>
+  <s id="TrayFallback" zh="计时器" en="Timer"/>
+  <s id="TrayWaiting" zh="等待切入空洞骑士" en="Waiting for Hollow Knight"/>
+  <s id="TrayChange" zh="更换计时器" en="Switch timer"/>
+  <s id="TrayStats" zh="已恢复 {0} 次" en="Restored {0}×"/>
+  <s id="TrayHidden" zh="计时器已隐藏或尚未就绪" en="Timer hidden or starting"/>
+  <s id="TrayPermission" zh="无法调整窗口，请用相同权限运行" en="Check app permissions"/>
+  <s id="TrayRestoring" zh="正在恢复计时器层级" en="Restoring timer"/>
+  <s id="TrayActive" zh="空洞骑士置顶保护中" en="Pinning in Hollow Knight"/>
+</strings>
