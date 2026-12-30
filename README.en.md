@@ -8,6 +8,12 @@
 
 ![PinSplit showing a sample Hollow Knight splits file](docs/en.png)
 
+## Why not just use "Always On Top"?
+
+For a lot of setups, that's honestly enough. I made PinSplit because on my single monitor, LiveSplit kept ending up behind Hollow Knight whenever the game took focus — Always On Top or not. Clicking the timer back steals keyboard focus from the game, which sucks mid-run.
+
+PinSplit just keeps the timer above the game while the game is in the foreground, without taking focus. If you never run into this, you don't need it.
+
 ## Get started
 
 Extract the Windows ZIP from Releases and run `PinSplit.exe`. You need Windows, .NET Framework 4.8 and a separate installation of LiveSplit for desktop. When upgrading, exit the previous helper first. You can leave LiveSplit open.

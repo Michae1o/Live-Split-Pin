@@ -8,6 +8,12 @@
 
 ![PinSplit 中文界面，使用示例分段文件](docs/zh-CN.png)
 
+## 为什么不用 LiveSplit 的「始终置顶」？
+
+对很多人来说，那个选项确实够用了。我做 PinSplit 是因为自己单屏跑的时候，LiveSplit 老是被游戏盖住——开了始终置顶也一样，游戏一抢焦点计时器就到后面去了。点它回来又会抢游戏的键盘焦点，跑到一半最怕这个。
+
+PinSplit 就是在游戏位于前台时把计时器保持在游戏上方，且不抢焦点。如果你从来没遇到过这个问题，那就不需要它。
+
 ## 开始使用
 
 解压 Release 中的 Windows ZIP，运行 `PinSplit.exe`。需要 Windows、.NET Framework 4.8 和单独安装的桌面版 LiveSplit。升级时先退出旧版助手，LiveSplit 可以保持运行。
